@@ -1,6 +1,6 @@
-using Assets.SeriaDictionary;
+using SeriaDictFramework;
 using UnityEngine;
 public class TestScript : MonoBehaviour
 {
-    [SerializeField] private SeriaDictionary<bool, Transform> _1;
+    [SerializeField] private SerializedDictionary<bool, Transform> _1;
 }

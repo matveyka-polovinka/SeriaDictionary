@@ -1,10 +1,10 @@
 ﻿using System.Collections.Generic;
 using UnityEngine;
 
-namespace SeriaDictionary
+namespace SeriaDictFramework
 {
     [System.Serializable]
-    public sealed class SeriaDictionary<TKey, TValue>
+    public sealed class SerializedDictionary<TKey, TValue>
     {
         [SerializeField] private List<SeriaDictItem> _items;
 
